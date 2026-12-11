@@ -1,0 +1,11 @@
+{
+  "stickers": {
+    "title": "Andy-Sticker finden und herunterladen",
+    "paragraphs": [
+      "Gib unter „Sticker suchen“ einen Begriff, eine Nummer oder ein Emoji ein. Mit „Kategorie“ grenzt du die Auswahl ein. „Weitere Sticker anzeigen“ blendet zusätzliche Treffer ein.",
+      "Unter „Vorschauhintergrund“ wechselst du zwischen „Schachbrett“, „Hell“ und „Dunkel“. Das ändert nur die Darstellung; die Originaldateien bleiben transparent.",
+      "Mit „Abspielen“ startet die Animation eines Stickers. „Stoppen“ zeigt wieder das ruhige Vorschaubild. Animationen laufen erst, wenn du sie einschaltest.",
+      "„PNG laden“ speichert das animierte Original. Die Emoji-Zuordnung steht auf der Karte und unten als CSV bereit. Zum Installieren als Stickerpaket verwendest du den Sticker-Ersteller deines Messengers."
+    ]
+  }
+}

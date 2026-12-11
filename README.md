@@ -1,37 +1,42 @@
-# Sticker4M3
+# Sticker4M3 – die Andy-Sammlung
 
-Hier sammeln wir freigegebene Sticker mit Figuren und Motiven aus der 4M3-Welt. Den Anfang macht Andy, unser virtueller Hamster.
+Alle **68 Andy-Sticker** aus dem überarbeiteten Paket, mit transparentem Hintergrund und Animation. Die Galerie bietet Suche nach Motiv, Nummer oder Emoji, Kategorien, drei Vorschauhintergründe und einzelne PNG-Downloads.
 
-## Öffentliche Stickerseite
+**Eigene Projektseite:** https://4m3projects.github.io/sticker4m3/
 
-[Sticker ansehen und herunterladen](https://4m3projects.github.io/infos/projekte/sticker/)
+Die komplette Website einschließlich Bildern, Vorschauen, Skripten und Hilfe liegt in diesem Repository. Die 4M3-Hauptseite erhält nur einen Eintrag unter **Projekte → Sticker**.
 
-Auf der [4M3-Hauptseite](https://4m3projects.github.io/) findest du die Sammlung unter **Projekte → Sticker**. Die Galerie bietet eine große Vorschau, Schachbrett-, helle und dunkle Vorschauhintergründe sowie einen direkten PNG-Download. Oben rechts öffnet **?** die Hilfe.
+## Motive und Dateien
 
-## Erster Sticker: Andy
+- Die 68 unveränderten Originale liegen unter `stickers/andy/animated/andy-01.png` bis `andy-68.png`. Es sind animierte PNG-Dateien (APNG), jeweils 512 × 512 Pixel.
+- [Katalog mit allen Motiven](stickers/andy/catalog.json) und [Emoji-Zuordnung als CSV](stickers/andy/emoji-zuordnung.csv).
+- `assets/andy-previews.png` bündelt ruhige, verkleinerte Vorschauen aus dem ersten Bild jedes Originals. Animationen werden erst auf „Abspielen“ geladen; „Stoppen“ stellt die Vorschau wieder her. Immer nur ein Sticker spielt gleichzeitig.
+- Das bisher veröffentlichte Begrüßungsmotiv bleibt unter [stickers/andy/andy-01.png](stickers/andy/andy-01.png) erhalten und dient als Cover.
 
 ### Andy – ein fröhliches Hallo
 
-[Transparente PNG herunterladen](stickers/andy/andy-01.png)
+Andy, ein grau-brauner Hamster mit großen dunklen Augen, rosa Ohren und heller Brust, sitzt frontal und lächelt mit geöffnetem Mund. Die Vorderpfoten liegen vor seinem runden Körper; der Hintergrund ist transparent.
 
-**Bildbeschreibung:** Andy, ein grau-brauner Hamster mit großen dunklen Augen, rosa Ohren und heller Brust, sitzt frontal und lächelt mit geöffnetem Mund. Die Vorderpfoten liegen vor seinem runden Körper. Der Hintergrund ist transparent.
+## Lokal starten und prüfen
 
-**Datei:** `stickers/andy/andy-01.png` · statische PNG mit Alphakanal · 512 × 512 Pixel.
+Im Repository `python -m http.server 8000` starten und `http://localhost:8000` öffnen. Alle Dateien der Galerie sind lokal enthalten. Navigation zu Hauptseite, Projekten und Impressum führt ins öffentliche 4M3-Angebot.
 
-![Andy sitzt frontal, lächelt und hält seine Vorderpfoten vor dem Körper.](stickers/andy/andy-01.png)
+Automatische Prüfungen:
 
-## Aufbau und Veröffentlichung
+```sh
+node tools/check-gallery.mjs
+node --check script.js
+node --check shared/site.js
+```
 
-Die Galerie liegt in `index.html`, `styles.css` und `script.js`. Die Bilder bleiben unter `stickers/`. Navigation, Darstellung, Teilen und Hilfe verwenden die gemeinsamen Dateien `/site.css`, `/site.js` und `/help-topics.json` der Hauptseite.
+Die Prüfung vergleicht Anzahl, Maße und Prüfsummen aller 68 Originale und kontrolliert Karten, Downloadlinks und Hilfedaten. Suche, Kategorien, Nachladen, Einzelanimationen, PNG-Download und Hilfe zusätzlich im Browser bei 320×480, 480×320, 390×844 und Desktop prüfen. Die Galerie enthält auch ohne JavaScript alle 68 Karten und Downloadlinks; nur Komfortfunktionen benötigen JavaScript.
 
-Veröffentlicht wird über das bestehende GitHub Pages der [Hauptseite](https://github.com/4m3projects/4m3projects.github.io): Die Dateien dieses Repositories werden unter `infos/projekte/sticker/` übernommen. Der Einstieg liegt in `infos/projekte/index.html`; Hilfethema und Hilfe-Direktlink stehen in `help-topics.json` und `infos/projekte/hilfe/index.html`. Änderungen in beiden Repositories zusammen pflegen und die öffentliche URL nach dem Pages-Build prüfen. Für diese Fassung ist kein eigenes Pages-Setup dieses Repositories erforderlich.
+## Veröffentlichung
 
-## Lokale Vorschau und Prüfungen
+`.github/workflows/pages.yml` prüft Änderungen und veröffentlicht bei Änderungen auf **main** eine Website aus diesem Repository. Unter **Settings → Pages → Source** muss **GitHub Actions** gewählt sein. Der Workflow übernimmt ausschließlich die öffentlichen Seitendateien und Assets in das Pages-Artefakt. Eine Weiterleitung bzw. Projektkarte auf der Hauptseite verweist auf die eigene Projektseite; dort wird keine zweite Galerie gepflegt.
 
-Für die vollständige Vorschau die Dateien der Galerie in einem Checkout der Hauptseite unter `infos/projekte/sticker/` ablegen. Im Hauptseiten-Checkout `python -m http.server 8000` starten und `http://localhost:8000/infos/projekte/sticker/` öffnen. So stehen die gemeinsamen Dateien und Navigation ebenfalls bereit.
+## Hilfe und Pflege
 
-Geprüft: Projekte → Sticker, PNG-Download, alle Vorschauhintergründe, Hell- und Dunkelmodus, Hilfe mit Escape und Fokus-Rückgabe, Scrollen im Hilfedialog sowie simuliert nicht ladbarer Hilfetext. Die Ansichten 320 × 480, 480 × 320, 390 × 844 und 1280 × 800 CSS-Pixel wurden im Desktop-Browser simuliert. Die unveränderte Original-PNG ist transparent und hat auf allen Seiten freien Rand. JavaScript-Syntax, statische Links und Open-Graph-Metadaten wurden geprüft. Vorschau und Download bleiben als normale HTML-Inhalte auch ohne JavaScript erreichbar.
+Die Hilfe liegt in `help-topics.json` und lädt erst beim Öffnen. `shared/site.css` und `shared/site.js` beruhen auf den gemeinsamen 4M3-Bausteinen; die Galerie verwendet dieselben Dialogregeln und Darstellungs-Einstellungen. Arbeitsregeln stehen in [AGENTS.md](AGENTS.md).
 
-## Weitere Sticker
-
-Pro Figur ein Ordner unter `stickers/`; weitere Motive von Andy heißen beispielsweise `andy-02.png` und `andy-03.png`. Dateinamen bleiben klein geschrieben und ohne Leerzeichen. In dieses öffentliche Repository kommen nur ausdrücklich für die Veröffentlichung freigegebene Dateien. Eine Freigabe zur Veröffentlichung ist keine pauschale Lizenz zur Weiterverwendung.
+Nur ausdrücklich freigegebene Motive veröffentlichen. Die Originale nicht neu zeichnen oder verändern. Eine Freigabe zur Veröffentlichung ist keine pauschale Lizenz zur Weiterverwendung.
