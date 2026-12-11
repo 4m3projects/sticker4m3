@@ -30,12 +30,18 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - uses: actions/configure-pages@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==13.0.0
       - name: Öffentliche Dateien bereitstellen
         run: |
           mkdir _site
           cp index.html styles.css script.js favicon.svg help-topics.json _site/
           cp -R assets shared stickers _site/
           touch _site/.nojekyll
+          python tools/build-andy-whatsapp.py --repo . --out _site/stickers/whatsapp/andy --jobs 4
+          python tools/build-whatsapp-packs.py --site _site
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
