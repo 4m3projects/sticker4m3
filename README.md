@@ -12,6 +12,10 @@ Die komplette Website einschließlich Bildern, Vorschauen, Skripten und Hilfe li
 
 [Andy und Cat für WhatsApp](https://4m3projects.github.io/sticker4m3/stickers/whatsapp/): 68 Andy-Originalmotive als abgeleitete WebP-Dateien in derselben Auflösung von 512 × 512 Pixeln. Die zwei freigegebenen Cat-Motive liegen zusätzlich als 768-Pixel-Master unter `stickers/cat/master/`. WhatsApp-Versionen sind davon getrennt. GitHub Pages erzeugt die Andy-Dateien und die Importpakete beim Build. Die Pakete werden lokal in einer App importiert, die animierte `.wastickers` unterstützt; es werden keine WhatsApp-Konten oder Stickerläden automatisch geändert.
 
+### Andy Top 30
+
+Das empfohlene erste WhatsApp-Paket enthält 30 häufige Chat-Reaktionen aus den bestehenden Motiven, mit Herz, Küsschen und Umarmung. Auswahl orientiert sich an [Emoji-Häufigkeiten von Unicode](https://blog.unicode.org/2021/12/our-most-frequently-used-emoji.html), nicht an einer WhatsApp-internen Statistik. `tools/build-andy-top30.py` interpoliert Bewegungen in passender Qualität und hält 512 × 512 Pixel, Transparenz, ursprüngliche Laufzeit und das Limit von 500.000 Byte ein. Die Original-APNGs und die vollständigen WhatsApp-Pakete in Signal-Reihenfolge bleiben unverändert.
+
 ## Motive und Dateien
 
 - Die 68 unveränderten Originale liegen unter `stickers/andy/animated/andy-01.png` bis `andy-68.png`. Es sind animierte PNG-Dateien (APNG), jeweils 512 × 512 Pixel.

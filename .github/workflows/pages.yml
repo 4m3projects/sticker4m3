@@ -33,7 +33,7 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
-      - run: python -m pip install Pillow==13.0.0
+      - run: python -m pip install Pillow==13.0.0 numpy==2.2.6 opencv-python-headless==4.12.0.88
       - name: Öffentliche Dateien bereitstellen
         run: |
           mkdir _site
@@ -42,6 +42,7 @@ jobs:
           touch _site/.nojekyll
           python tools/build-andy-whatsapp.py --repo . --out _site/stickers/whatsapp/andy --jobs 4
           python tools/build-whatsapp-packs.py --site _site
+          python tools/build-andy-top30.py --repo . --out _site/stickers/whatsapp/top30 --jobs 3
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
