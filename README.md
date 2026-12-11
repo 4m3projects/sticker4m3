@@ -1,6 +1,12 @@
 # Sticker4M3
 
-Hier sammeln wir Sticker mit Figuren und Motiven aus der 4M3-Welt. Den Anfang macht Andy, unser virtueller Hamster. Die Stickerseite zeigt die freigegebenen Motive mit Vorschau und PNG-Download.
+Hier sammeln wir freigegebene Sticker mit Figuren und Motiven aus der 4M3-Welt. Den Anfang macht Andy, unser virtueller Hamster.
+
+## Öffentliche Stickerseite
+
+[Sticker ansehen und herunterladen](https://4m3projects.github.io/sticker4m3/)
+
+Auf der [4M3-Hauptseite](https://4m3projects.github.io/) findest du die Sammlung unter **Projekte → Sticker**. Die Galerie bietet eine große Vorschau, Schachbrett-, helle und dunkle Vorschauhintergründe sowie einen direkten PNG-Download. Oben rechts öffnet **?** die Hilfe.
 
 ## Erster Sticker: Andy
 
@@ -10,17 +16,21 @@ Hier sammeln wir Sticker mit Figuren und Motiven aus der 4M3-Welt. Den Anfang ma
 
 **Bildbeschreibung:** Andy, ein grau-brauner Hamster mit großen dunklen Augen, rosa Ohren und heller Brust, sitzt frontal und lächelt mit geöffnetem Mund. Die Vorderpfoten liegen vor seinem runden Körper. Der Hintergrund ist transparent.
 
-**Datei:** `stickers/andy/andy-01.png` · PNG mit Alphakanal · 512 × 512 Pixel.
+**Datei:** `stickers/andy/andy-01.png` · statische PNG mit Alphakanal · 512 × 512 Pixel.
 
 ![Andy sitzt frontal, lächelt und hält seine Vorderpfoten vor dem Körper.](stickers/andy/andy-01.png)
 
-## Stickerseite
+## Aufbau und Veröffentlichung
 
-Die responsive Seite liegt in [index.html](index.html), mit [Stylesheet](styles.css) und [Vorschau-Steuerung](script.js). Sie bindet das freigegebene Andy-Motiv direkt ein und bietet einen PNG-Download sowie Schachbrett-, helle und dunkle Vorschauhintergründe. Alle Funktionen zum Ansehen und Herunterladen funktionieren ohne externe Dienste; JavaScript ergänzt nur den Hintergrundwechsel.
+Die Galerie liegt in `index.html`, `styles.css` und `script.js`. Die Bilder bleiben unter `stickers/`. Navigation, Darstellung, Teilen und Hilfe verwenden die gemeinsamen Dateien `/site.css`, `/site.js` und `/help-topics.json` der Hauptseite.
 
-Für die Veröffentlichung in **Settings → Pages** die Quelle **Deploy from a branch**, den Branch **main** und den Ordner **/(root)** wählen und speichern. Die Adresse lautet nach der Aktivierung: [Sticker4M3](https://4m3projects.github.io/sticker4m3/).
+Veröffentlicht wird über das bestehende GitHub Pages der [Hauptseite](https://github.com/4m3projects/4m3projects.github.io): Die Dateien dieses Repositories werden unter `sticker4m3/` übernommen. Der Einstieg liegt in `infos/projekte/index.html`; Hilfethema und Hilfe-Direktlink stehen in `help-topics.json` und `infos/projekte/hilfe/index.html`. Änderungen in beiden Repositories zusammen pflegen und die öffentliche URL nach dem Pages-Build prüfen. Für diese Fassung ist kein eigenes Pages-Setup dieses Repositories erforderlich.
 
-Für eine lokale Vorschau im Repository `python -m http.server 8000` starten und `http://localhost:8000` öffnen.
+## Lokale Vorschau und Prüfungen
+
+Für die vollständige Vorschau die Dateien der Galerie in einem Checkout der Hauptseite unter `sticker4m3/` ablegen. Im Hauptseiten-Checkout `python -m http.server 8000` starten und `http://localhost:8000/sticker4m3/` öffnen. So stehen die gemeinsamen Dateien und Navigation ebenfalls bereit.
+
+Geprüft: Projekte → Sticker, PNG-Download, alle Vorschauhintergründe, Hell- und Dunkelmodus, Hilfe mit Escape und Fokus-Rückgabe, Scrollen im Hilfedialog sowie simuliert nicht ladbarer Hilfetext. Die Ansichten 320 × 480, 480 × 320, 390 × 844 und 1280 × 800 CSS-Pixel wurden im Desktop-Browser simuliert. Die unveränderte Original-PNG ist transparent und hat auf allen Seiten freien Rand. JavaScript-Syntax, statische Links und Open-Graph-Metadaten wurden geprüft. Vorschau und Download bleiben als normale HTML-Inhalte auch ohne JavaScript erreichbar.
 
 ## Weitere Sticker
 
