@@ -1,8 +1,9 @@
 # Sticker4M3 pflegen
 
-- Halte die [gemeinsamen 4M3-Projektregeln](https://github.com/4m3projects/4m3projects.github.io/blob/main/docs/4m3-projektstandard.md) ein, insbesondere Hilfe, Dialoge und Vorschauen beim Teilen.
-- `stickers/` enthält ausdrücklich zur Veröffentlichung freigegebene Originalmotive. Andy nicht neu zeichnen, durch Platzhalter ersetzen oder ohne Auftrag verändern. Transparenz und freie Bildränder erhalten.
-- `index.html`, `styles.css` und `script.js` bilden die Galerie. Die Hauptseite veröffentlicht dieselben Dateien unter `infos/projekte/sticker/`. Bei Änderungen beide Repositories gemeinsam pflegen; keine getrennte Galerie oder zusätzliche Anmeldung einführen.
-- Die gemeinsamen Bausteine für Navigation, Themen und Dialoge kommen aus dem Hauptseiten-Repository. Das Hilfethema `stickers` liegt dort in `help-topics.json`; die Routen-Zuordnung steht in `site.js`. Den Direkteinstieg `?hilfe=1` erhalten. Hilfetexte erst beim Öffnen laden.
-- Tests auf einem Branch und im Pull Request dokumentieren. Projekte → Sticker, PNG-Download, Vorschauhintergründe, Hilfe mit × und Escape sowie Fokus-Rückgabe prüfen. Bei sichtbaren Änderungen 320×480, 480×320, 390×844 und Desktop testen; Browser-Simulation als solche benennen.
-- Nach Veröffentlichung die öffentliche Galerie, PNG, Open-Graph-Vorschau und den Einstieg der Hauptseite prüfen. Veröffentlichungsweg und Ergebnisse in der README aktuell halten.
+- Wende den [4M3-Projektstandard](https://github.com/4m3projects/4m3projects.github.io/blob/main/docs/4m3-projektstandard.md) an, insbesondere Hilfe, Dialoge, kleine Bildschirme und Vorschaubilder beim Teilen.
+- Die vollständige Website und alle 68 Originalmotive gehören in dieses Repository. Veröffentlichung erfolgt auf der eigenen GitHub-Pages-Projektseite aus `main` über `.github/workflows/pages.yml`. Die Hauptseite enthält nur einen Einstieg bzw. eine Weiterleitung; keine zweite Galerie pflegen.
+- Originale unter `stickers/andy/animated/` unverändert lassen. Prüfsummen, Nummern, Emoji-Zuordnung und Titel in `catalog.json` erhalten. Vorschaubilder sind technische Ableitungen; keine neuen Posen zeichnen oder Platzhalter einsetzen.
+- Alle 68 Karten und Downloadlinks bleiben ohne JavaScript im HTML. Animationen erst nach bewusstem Abspielen laden und jederzeit stoppen können. Suche, Kategorien und Nachladen dürfen keine Originale verändern.
+- Hilfe in `help-topics.json` und sichtbare Beschriftungen gemeinsam pflegen. Hilfetexte erst beim Öffnen laden. `shared/` enthält die lokalen gemeinsamen 4M3-Bausteine. Modale Dialoge benötigen festen Kopf mit ×, scrollenden Inhalt, Escape und Fokus-Rückgabe.
+- Auf einem Branch prüfen und im Pull Request dokumentieren: `node tools/check-gallery.mjs`, JavaScript-Syntax, Suche, Kategorien, Nachladen, Abspielen/Stoppen, PNG-Download und Hilfe. Browser-Simulation bei 320×480, 480×320, 390×844 und Desktop als Simulation benennen.
+- Nach Veröffentlichung die eigene öffentliche Projektseite, Bilder und Downloadlinks sowie Projekte → Sticker auf der Hauptseite prüfen. README und Veröffentlichungsweg aktuell halten.
