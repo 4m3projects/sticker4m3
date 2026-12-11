@@ -4,7 +4,7 @@ Hier sammeln wir freigegebene Sticker mit Figuren und Motiven aus der 4M3-Welt. 
 
 ## Öffentliche Stickerseite
 
-[Sticker ansehen und herunterladen](https://4m3projects.github.io/sticker4m3/)
+[Sticker ansehen und herunterladen](https://4m3projects.github.io/infos/projekte/sticker/)
 
 Auf der [4M3-Hauptseite](https://4m3projects.github.io/) findest du die Sammlung unter **Projekte → Sticker**. Die Galerie bietet eine große Vorschau, Schachbrett-, helle und dunkle Vorschauhintergründe sowie einen direkten PNG-Download. Oben rechts öffnet **?** die Hilfe.
 
@@ -24,11 +24,11 @@ Auf der [4M3-Hauptseite](https://4m3projects.github.io/) findest du die Sammlung
 
 Die Galerie liegt in `index.html`, `styles.css` und `script.js`. Die Bilder bleiben unter `stickers/`. Navigation, Darstellung, Teilen und Hilfe verwenden die gemeinsamen Dateien `/site.css`, `/site.js` und `/help-topics.json` der Hauptseite.
 
-Veröffentlicht wird über das bestehende GitHub Pages der [Hauptseite](https://github.com/4m3projects/4m3projects.github.io): Die Dateien dieses Repositories werden unter `sticker4m3/` übernommen. Der Einstieg liegt in `infos/projekte/index.html`; Hilfethema und Hilfe-Direktlink stehen in `help-topics.json` und `infos/projekte/hilfe/index.html`. Änderungen in beiden Repositories zusammen pflegen und die öffentliche URL nach dem Pages-Build prüfen. Für diese Fassung ist kein eigenes Pages-Setup dieses Repositories erforderlich.
+Veröffentlicht wird über das bestehende GitHub Pages der [Hauptseite](https://github.com/4m3projects/4m3projects.github.io): Die Dateien dieses Repositories werden unter `infos/projekte/sticker/` übernommen. Der Einstieg liegt in `infos/projekte/index.html`; Hilfethema und Hilfe-Direktlink stehen in `help-topics.json` und `infos/projekte/hilfe/index.html`. Änderungen in beiden Repositories zusammen pflegen und die öffentliche URL nach dem Pages-Build prüfen. Für diese Fassung ist kein eigenes Pages-Setup dieses Repositories erforderlich.
 
 ## Lokale Vorschau und Prüfungen
 
-Für die vollständige Vorschau die Dateien der Galerie in einem Checkout der Hauptseite unter `sticker4m3/` ablegen. Im Hauptseiten-Checkout `python -m http.server 8000` starten und `http://localhost:8000/sticker4m3/` öffnen. So stehen die gemeinsamen Dateien und Navigation ebenfalls bereit.
+Für die vollständige Vorschau die Dateien der Galerie in einem Checkout der Hauptseite unter `infos/projekte/sticker/` ablegen. Im Hauptseiten-Checkout `python -m http.server 8000` starten und `http://localhost:8000/infos/projekte/sticker/` öffnen. So stehen die gemeinsamen Dateien und Navigation ebenfalls bereit.
 
 Geprüft: Projekte → Sticker, PNG-Download, alle Vorschauhintergründe, Hell- und Dunkelmodus, Hilfe mit Escape und Fokus-Rückgabe, Scrollen im Hilfedialog sowie simuliert nicht ladbarer Hilfetext. Die Ansichten 320 × 480, 480 × 320, 390 × 844 und 1280 × 800 CSS-Pixel wurden im Desktop-Browser simuliert. Die unveränderte Original-PNG ist transparent und hat auf allen Seiten freien Rand. JavaScript-Syntax, statische Links und Open-Graph-Metadaten wurden geprüft. Vorschau und Download bleiben als normale HTML-Inhalte auch ohne JavaScript erreichbar.
 
