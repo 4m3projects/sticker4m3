@@ -8,6 +8,10 @@ Die komplette Website einschließlich Bildern, Vorschauen, Skripten und Hilfe li
 
 [Andy-Sticker in Signal öffnen](https://signal.art/addstickers/#pack_id=7a1b1c2a5c5002ae0da5e5e0dbacef64&pack_key=ff54950d0b56dbef98e6821114ac5a4973dcaf919fb0270b756f320380530a45).
 
+## WhatsApp-Versionen
+
+[Andy und Cat für WhatsApp](https://4m3projects.github.io/sticker4m3/stickers/whatsapp/): 68 Andy-Originalmotive als abgeleitete WebP-Dateien in derselben Auflösung von 512 × 512 Pixeln. Die zwei freigegebenen Cat-Motive liegen zusätzlich als 768-Pixel-Master unter `stickers/cat/master/`. WhatsApp-Versionen sind davon getrennt. GitHub Pages erzeugt die Andy-Dateien und die Importpakete beim Build. Die Pakete werden lokal in einer App importiert, die animierte `.wastickers` unterstützt; es werden keine WhatsApp-Konten oder Stickerläden automatisch geändert.
+
 ## Motive und Dateien
 
 - Die 68 unveränderten Originale liegen unter `stickers/andy/animated/andy-01.png` bis `andy-68.png`. Es sind animierte PNG-Dateien (APNG), jeweils 512 × 512 Pixel.
