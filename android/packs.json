@@ -1,0 +1,12 @@
+[
+  {"id":"andy-top-30","name":"Andy 4M3 · Top 30","version":2026121101,"archive":"top30/andy-top-30.wastickers","metadata":"top30"},
+  {"id":"cat-und-andy-start","name":"Cat & Andy 4M3","version":1,"archive":"packs/cat-und-andy-start.wastickers",
+   "stickers":[
+      {"file":"01-cat-winken.webp","emoji":"👋","title":"Cat winkt"},
+      {"file":"02-cat-filmklappe.webp","emoji":"🎬","title":"Cat mit Filmklappe"},
+      {"file":"03-andy-06.webp","emoji":"👋","title":"Andy winkt"}
+   ]},
+  {"id":"andy-1","name":"Andy 4M3 · Teil 1","version":1,"archive":"packs/andy-1.wastickers","andyRange":[1,30]},
+  {"id":"andy-2","name":"Andy 4M3 · Teil 2","version":1,"archive":"packs/andy-2.wastickers","andyRange":[31,60]},
+  {"id":"andy-3","name":"Andy 4M3 · Teil 3","version":1,"archive":"packs/andy-3.wastickers","andyRange":[61,68]}
+]

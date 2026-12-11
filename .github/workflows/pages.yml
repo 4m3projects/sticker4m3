@@ -43,6 +43,9 @@ jobs:
           python tools/build-andy-whatsapp.py --repo . --out _site/stickers/whatsapp/andy --jobs 4
           python tools/build-whatsapp-packs.py --site _site
           python tools/build-andy-top30.py --repo . --out _site/stickers/whatsapp/top30 --jobs 3
+          python tools/build-android-catalog.py --site _site
+          sha256sum --check android/releases/SHA256SUMS
+          cp android/releases/Sticker4M3-0.2.0.apk _site/stickers/whatsapp/app/
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site

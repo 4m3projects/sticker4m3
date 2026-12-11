@@ -8,6 +8,12 @@
 - Auf einem Branch prüfen und im Pull Request dokumentieren: `node tools/check-gallery.mjs`, JavaScript-Syntax, Suche, Kategorien, Nachladen, Abspielen/Stoppen, PNG-Download und Hilfe. Browser-Simulation bei 320×480, 480×320, 390×844 und Desktop als Simulation benennen.
 - Nach Veröffentlichung die eigene öffentliche Projektseite, Bilder und Downloadlinks sowie Projekte → Sticker auf der Hauptseite prüfen. README und Veröffentlichungsweg aktuell halten.
 
+## Pakete für die Android-App pflegen
+
+- Neue oder geänderte animierte Pakete in `android/packs.json` eintragen. Das verknüpfte `.wastickers`-Archiv muss in der Pages-Ausgabe liegen. Version bei Inhaltsänderungen erhöhen; ID beibehalten. Prüfsummen, Dateigrößen und Katalog werden automatisch erzeugt.
+- Technische Regeln und ein Beispiel stehen in `android/README.md`. Android-Updates behalten Paket-ID, Provider-Adresse und Signatur. Keine Signierschlüssel, Zugangsdaten oder privaten Testdaten ins Repository aufnehmen.
+- Vor der Freigabe den Katalog und alle Paketlinks sowie bei APK-Updates die signierte Datei prüfen. Ein erfolgreicher statischer Check ist kein WhatsApp-Handytest.
+
 ## Neue animierte Sticker erstellen
 
 Diese Regeln gelten für **neue** Motive. Die vorhandenen 68 Andy-Originale bleiben unverändert. Andy ist eine Vorlage für Motivwahl, Lesbarkeit und Wiedererkennung, nicht für das Kopieren seiner Posen auf andere Figuren.
