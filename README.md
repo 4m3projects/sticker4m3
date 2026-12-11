@@ -4,14 +4,15 @@ Hier sammeln wir Sticker mit Figuren und Motiven aus der 4M3-Welt. Den Anfang ma
 
 ## Erster Sticker: Andy
 
-Der Upload steht noch aus. Vorgesehener Pfad im Repository: `stickers/andy/andy-01.png`.
+### Andy – ein fröhliches Hallo
 
-### Auftrag für Codex
+[Transparente PNG herunterladen](stickers/andy/andy-01.png)
 
-- Nimm das von Jens freigegebene Andy-Motiv. Lege die fertige Datei als PNG mit transparentem Hintergrund unter `stickers/andy/andy-01.png` ab. Verwende keinen Platzhalter und zeichne das Motiv nicht neu.
-- Prüfe, dass sich die PNG öffnen lässt, der Hintergrund transparent ist und das Motiv am Rand nicht abgeschnitten wird.
-- Ergänze nach dem Upload hier einen relativen Link zur Datei, einen kurzen Titel und eine Bildbeschreibung für die spätere Stickerseite. Melde Jens den Link zum Commit oder Pull Request.
-- Die Website gehört zum nächsten Schritt. Für diesen Upload sind weder eine neue Seite noch Änderungen an GitHub Pages nötig.
+**Bildbeschreibung:** Andy, ein grau-brauner Hamster mit großen dunklen Augen, rosa Ohren und heller Brust, sitzt frontal und lächelt mit geöffnetem Mund. Die Vorderpfoten liegen vor seinem runden Körper. Der Hintergrund ist transparent.
+
+**Datei:** `stickers/andy/andy-01.png` · PNG mit Alphakanal · 512 × 512 Pixel.
+
+![Andy sitzt frontal, lächelt und hält seine Vorderpfoten vor dem Körper.](stickers/andy/andy-01.png)
 
 ## Weitere Sticker
 
