@@ -6,6 +6,8 @@ Alle **68 Andy-Sticker** aus dem überarbeiteten Paket, mit transparentem Hinter
 
 Die komplette Website einschließlich Bildern, Vorschauen, Skripten und Hilfe liegt in diesem Repository. Die 4M3-Hauptseite erhält nur einen Eintrag unter **Projekte → Sticker**.
 
+[Andy-Sticker in Signal öffnen](https://signal.art/addstickers/#pack_id=7a1b1c2a5c5002ae0da5e5e0dbacef64&pack_key=ff54950d0b56dbef98e6821114ac5a4973dcaf919fb0270b756f320380530a45).
+
 ## Motive und Dateien
 
 - Die 68 unveränderten Originale liegen unter `stickers/andy/animated/andy-01.png` bis `andy-68.png`. Es sind animierte PNG-Dateien (APNG), jeweils 512 × 512 Pixel.
